@@ -5,11 +5,11 @@ Endüstriyel bir fizibilite çalışmasında, farklı tipteki parçaların tekni
 > **Gizlilik:** Bu klasörde müşteri verisi yoktur. Kodlar gerçek projedeki yöntemlerin genelleştirilmiş, yeniden yazılmış hâlidir; görüntüler ya kendi ürettiğim sentetik sahnelerdir ya da bulanıklaştırılmıştır. Parça adları, ölçüleri ve teknik resimler paylaşılmamıştır.
 
 <p align="center">
-  <img src="../../images/calismalar/olcum_sahadan.jpg" width="820"><br>
-  <sub>Sahadan örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub>
+  <img src="../../images/calismalar/olcum_ornekler.jpg" width="820"><br>
+  <sub>Örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub>
 </p>
 
-## Sahada yapılanlar
+## Gerçek parçalarla yapılanlar
 
 | Parça | Asıl zorluk | Çözüm | Sonuç |
 |---|---|---|---|

@@ -1,25 +1,29 @@
 # Mustafa Sarı | Bilgisayar Mühendisliği ve Yapay Zeka
 
-Bilgisayar mühendisliği son sınıf öğrencisiyim. Yapay zeka alanında, ağırlıklı olarak bilgisayarlı görü üzerine çalışıyorum ve Dataguess'te endüstriyel yapay zeka projelerinde yer alıyorum.
+Bilgisayar mühendisliği son sınıf öğrencisiyim. Yapay zeka alanında, ağırlıklı olarak bilgisayarlı görü, görüntü işleme ve derin öğrenme üzerine çalışıyorum.
 
-[LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286)
+**Araçlar:** Python · PyTorch · YOLO · OpenCV · FastAPI · Docker
+
+[mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 
 ---
 
-## Dataguess | Endüstriyel Yapay Zeka
+## Endüstriyel Yapay Zeka
 
-Dataguess'te uzun dönem yapay zeka mühendisliği stajımı yapıyorum ve üretim hatları için görüntü işleme modelleri geliştiriyorum. Veri gizliliği nedeniyle çalışmalarımın yalnızca bazı kısımlarını paylaşıyorum.
+Dataguess'teki uzun dönem yapay zeka mühendisliği stajımda üretim hatları için yaptığım bilgisayarlı görü çalışmaları.
 
 ### Pres Hattında Hata Tespiti
-Sıcak pres hattından çıkan metal parçalardaki hataların tespiti için geliştirilen bir model. Modelin veri etiketleme ve eğitim çalışmalarında yer aldım, sahadaki cihazda çalıştırılmasına uzaktan destek verdim.
+Sıcak pres hattından çıkan metal parçalardaki hataları tespit eden nesne tespiti modeli.
+
+* **Görevim:** Veri etiketleme ve model eğitimine destek
+* **Model:** YOLOv11 Nano · 1024×1024
+* **Sonuç:** Precision 0.97 · Recall 0.97 · mAP50 0.98 · mAP50-95 0.72
 
 <p align="center">
   <img src="images/calismalar/press_etiket.jpg" width="400">
   <img src="images/calismalar/press_hat.jpg" width="400">
 </p>
-
-**Model:** YOLOv11 Nano · 1024×1024
-
+<p align="center"><sub>Gizlilik nedeniyle bulanıklaştırıldı</sub></p>
 <p align="center">
   <img src="images/calismalar/press_egitim_sonuclari.jpg" width="800">
 </p>
@@ -27,19 +31,17 @@ Sıcak pres hattından çıkan metal parçalardaki hataların tespiti için geli
   <img src="images/calismalar/press_confusion_matrix.jpg" width="400">
 </p>
 
-**Sonuç:** Precision 0.97 · Recall 0.97 · mAP50 0.98 · mAP50-95 0.72
-
 ### Çok Parçalı Temassız Ölçüm (POC)
 Altı farklı parça tipinde (düz cam panel, sac parça, bükülmüş boru, döner parça, vida ve kablo demeti) teknik resim ölçülerini kamerayla, parçaya dokunmadan okuyup toleransla karşılaştıran ve OK/NOK sonucu veren bir ölçüm sistemi üzerine fizibilite çalışması. Her parça için ışık, kalibrasyon ve ölçüm yöntemini ayrı kurdum; canlı ölçüm paneli, müşteriye gösterilen ölçüm videoları ve otomatik rapor üretimini geliştirdim.
 
 <p align="center">
-  <img src="images/calismalar/olcum_sahadan.jpg" width="800">
+  <img src="images/calismalar/olcum_ornekler.jpg" width="800">
 </p>
-<p align="center"><sub>Sahadan örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
+<p align="center"><sub>Örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
 
 **Yöntem:** Distorsiyon ve perspektif düzeltmesi · Parçanın kendisiyle ya da standart ölçülü bir kartla kalibrasyon · Alt-piksel kenar, RANSAC ve daire uydurma · Alttan aydınlatmalı siluet profili · Lab uzayında renk ve şerit tanıma · Kablo orta çizgisinden boy · Yanlış sonuç yerine "ölçülemedi" diyen tutarlılık denetimleri
 
-**Sonuç:** Vida 6/6 ve kablo renkleri 9/9 doğru; panelde 13 ölçüden 12'si, döner parçada 10 ölçüden 6'sı tolerans içinde. Panelde ±0,02 mm, döner parçada tekrar çekimlerde 0,03 mm tekrarlanabilirlik.
+**Sonuç:** Vida 6/6 ve kablo renkleri 9/9 doğru; panelde 13 ölçüden 12'si, döner parçada 10 ölçüden 6'sı tolerans içinde. Panelde ±0,02 mm, döner parçada tekrar çekimlerde 0,03 mm tekrarlanabilirlik. Tolerans dışı kalan ölçülerin nedenleri (parçanın yerleşimi, eğik bakış, yön etkisi) ayrıştırıldı; çözüm olarak sabit fikstür ve iki yönlü kalibrasyon önerildi.
 
 <p align="center">
   <img src="projeler/temassiz-olcum/ornek_cikti/arayuz.jpg" width="700">
@@ -54,23 +56,30 @@ Altı farklı parça tipinde (düz cam panel, sac parça, bükülmüş boru, dö
 
 **Teknolojiler:** Python · OpenCV · NumPy · Pillow · DepthAI · ffmpeg
 
-### Diğer Örnek Çalışmalar
-Farklı üretim alanlarında yer aldığım POC ve saha çalışmalarından örnekler. Bu çalışmalarda Luxonis OAK kameralarla bağlantı kurup görüntü topladım ve eğitilen modelleri kameralara deploy ettim.
+### Diğer Saha Çalışmaları
+Farklı üretim hatlarında hata tespiti ve varlık/yokluk kontrolü gibi POC ve saha çalışmaları. Bu işlerde görüntü toplama ve etiketlemeden modelin hattaki kamerada çalıştırılmasına kadar sürecin farklı adımlarında yer aldım.
 
 <p align="center">
   <img src="images/calismalar/poc_plastik_parca.jpg" width="260">
   <img src="images/calismalar/saha_etiket.jpg" width="260">
   <img src="images/calismalar/poc_elektronik_kart.jpg" width="260">
 </p>
+<p align="center"><sub>POC ve saha çalışmalarından örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
 
 ---
 
-## Öne Çıkan Projeler
+## Kişisel Projeler
 
 ### 1. Mutabık: Fiş OCR ve Mutabakat Sistemi
-Fiş fotoğrafını OCR ile okuyup sonucu Matrah + KDV = Toplam kuralıyla doğrulayan sistem; tutmayan fişleri nedeniyle birlikte "şüpheli" işaretliyor.
+Fiş fotoğrafını OCR ile okuyup sonucu Matrah + KDV = Toplam kuralıyla doğrulayan uçtan uca bir uygulama; tutmayan fişleri nedeniyle birlikte "şüpheli" işaretliyor. Ücretli API, bulut ya da GPU gerektirmeden yerelde çalışıyor.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mustafa037/mutabik/main/docs/screenshots/mobil-akis.png" width="640">
+</p>
+
 * **Özellikler:** OpenCV ile ön işleme, PaddleOCR ile okuma, ödeme çapraz kontrolü, harcama paneli ve telefondan çekim için mobil PWA.
-* **Sonuç:** Sentetik bozulmalı test setinde alan bazında %96–100 doğruluk, CPU'da fiş başına ortalama 2 sn. 239 otomatik test.
+* **Mühendislik:** FastAPI backend, Docker Compose ile tek komutla kurulum, 239 otomatik test ve GitHub Actions ile CI.
+* **Sonuç:** Sentetik bozulmalı test setinde alan bazında %96–100 doğruluk, CPU'da fiş başına ortalama 2 sn.
 * **Teknolojiler:** Python, FastAPI, PaddleOCR, OpenCV, SQLite, Streamlit, Docker
 * [Kaynak Kodları](https://github.com/Mustafa037/mutabik)
 
@@ -79,8 +88,7 @@ Fiş fotoğrafını OCR ile okuyup sonucu Matrah + KDV = Toplam kuralıyla doğr
 YOLOv8 tabanlı iki aşamalı sistem: önce plaka bölgesi tespit edilip kırpılıyor, ardından ayrı bir model karakterleri tespit edip soldan sağa dizerek plaka metnini oluşturuyor.
 * **Özellikler:** Plaka tespiti ve kırpma, klasik OCR yerine karakter bazlı nesne tespiti ile okuma, tek görselde birden fazla plaka desteği, tespit kutularıyla görselleştirilmiş sonuçlar.
 * **Teknolojiler:** Python, YOLOv8, OpenCV, Streamlit, NumPy, Pillow
-* [Kaynak Kodları](https://github.com/Mustafa037/number-plate-recognition-app)
-* [Canlı Demo](https://number-plate-recognition-app-6sv7vxpkfkpk6w3pkt692l.streamlit.app/)
+* [Kaynak Kodları](https://github.com/Mustafa037/number-plate-recognition-app) · [Canlı Demo](https://number-plate-recognition-app-6sv7vxpkfkpk6w3pkt692l.streamlit.app/)
 
 
 ### 3. Dermatoskopik Görüntülerle Deri Kanseri Sınıflandırması
@@ -94,5 +102,3 @@ Yapay Sinir Ağları dersi kapsamında 4 kişilik ekiple yaptığımız proje. I
 
 * **Diyabet Risk Tahmini:** Pima veri setinde eksik veri iyileştirmesi ve öznitelik mühendisliği (Glukoz/İnsülin oranı, BMI/yaş grupları) ile Random Forest tabanlı risk tahmini yapan Streamlit uygulaması. [Kaynak Kodları](https://github.com/Mustafa037/Diabetes-risk-prediction-app-ML) · [Canlı Demo](https://diabetes-risk-prediction-app-ml-tkfrjp7u4vewzjcj9cjkfz.streamlit.app/)
 * **Machine Learning Cookbook:** Keşifsel veri analizi, regresyon, SVM, Naive Bayes ve hiperparametre optimizasyonu çalışmalarımı içeren notebook havuzu. [Notebook Havuzu](https://github.com/Mustafa037/machine-learning-exercises)
-
----
