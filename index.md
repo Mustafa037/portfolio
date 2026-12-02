@@ -14,41 +14,53 @@ Dataguess'te uzun dönem yapay zeka mühendisliği stajımı yapıyorum ve üret
 Sıcak pres hattından çıkan metal parçalardaki hataların tespiti için geliştirilen bir model. Modelin veri etiketleme ve eğitim çalışmalarında yer aldım, sahadaki cihazda çalıştırılmasına uzaktan destek verdim.
 
 <p align="center">
-  <img src="images/dataguess/press_etiket.jpg" width="400">
-  <img src="images/dataguess/press_hat.jpg" width="400">
+  <img src="images/calismalar/press_etiket.jpg" width="400">
+  <img src="images/calismalar/press_hat.jpg" width="400">
 </p>
 
 **Model:** YOLOv11 Nano · 1024×1024
 
 <p align="center">
-  <img src="images/dataguess/press_egitim_sonuclari.jpg" width="800">
+  <img src="images/calismalar/press_egitim_sonuclari.jpg" width="800">
 </p>
 <p align="center">
-  <img src="images/dataguess/press_confusion_matrix.jpg" width="400">
+  <img src="images/calismalar/press_confusion_matrix.jpg" width="400">
 </p>
 
 **Sonuç:** Precision 0.97 · Recall 0.97 · mAP50 0.98 · mAP50-95 0.72
 
-### Kamera ile Cam Panel Ölçümü
-Cam panelin en ve boyunu, pişirme bölgelerinin konum ve çaplarını ölçüp teknik resimle karşılaştıran ve OK/NOK sonucu veren bir ölçüm sistemi.
+### Çok Parçalı Temassız Ölçüm (POC)
+Altı farklı parça tipinde (düz cam panel, sac parça, bükülmüş boru, döner parça, vida ve kablo demeti) teknik resim ölçülerini kamerayla, parçaya dokunmadan okuyup toleransla karşılaştıran ve OK/NOK sonucu veren bir ölçüm sistemi üzerine fizibilite çalışması. Her parça için ışık, kalibrasyon ve ölçüm yöntemini ayrı kurdum; canlı ölçüm paneli, müşteriye gösterilen ölçüm videoları ve otomatik rapor üretimini geliştirdim.
 
 <p align="center">
-  <img src="images/dataguess/cam_panel_olcum.jpg" width="700">
+  <img src="images/calismalar/olcum_sahadan.jpg" width="800">
 </p>
+<p align="center"><sub>Sahadan örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
 
-**Yöntem:** Distorsiyon ve perspektif düzeltmesi · Parçanın kendisiyle kalibrasyon · Alt-piksel kenar tespiti · Daire uydurma
+**Yöntem:** Distorsiyon ve perspektif düzeltmesi · Parçanın kendisiyle ya da standart ölçülü bir kartla kalibrasyon · Alt-piksel kenar, RANSAC ve daire uydurma · Alttan aydınlatmalı siluet profili · Lab uzayında renk ve şerit tanıma · Kablo orta çizgisinden boy · Yanlış sonuç yerine "ölçülemedi" diyen tutarlılık denetimleri
 
-**Sonuç:** ±0.02 mm tekrarlanabilirlik · Ölçüm başına ~5 sn
+**Sonuç:** Vida 6/6 ve kablo renkleri 9/9 doğru; panelde 13 ölçüden 12'si, döner parçada 10 ölçüden 6'sı tolerans içinde. Panelde ±0,02 mm, döner parçada tekrar çekimlerde 0,03 mm tekrarlanabilirlik.
 
-**Teknolojiler:** Python · OpenCV · NumPy · DepthAI
+<p align="center">
+  <img src="projeler/temassiz-olcum/ornek_cikti/arayuz.jpg" width="700">
+</p>
+<p align="center">
+  <img src="projeler/temassiz-olcum/ornek_cikti/panel.jpg" width="520">
+  <img src="projeler/temassiz-olcum/ornek_cikti/kablo_renk.jpg" width="340">
+</p>
+<p align="center"><sub>Temsili görseller: örnek kodun sentetik test sahnelerindeki çıktıları</sub></p>
+
+**Kod:** [Genelleştirilmiş örnek kodlar ve sentetik doğrulama](https://github.com/Mustafa037/portfolio/tree/main/projeler/temassiz-olcum). Geometrisi bilinen sentetik sahnelerde halka çapı ±0,01 mm, mil ölçüleri ±0,015 mm, kablo boyu ±0,3 mm hatayla ölçülüyor.
+
+**Teknolojiler:** Python · OpenCV · NumPy · Pillow · DepthAI · ffmpeg
 
 ### Diğer Örnek Çalışmalar
 Farklı üretim alanlarında yer aldığım POC ve saha çalışmalarından örnekler. Bu çalışmalarda Luxonis OAK kameralarla bağlantı kurup görüntü topladım ve eğitilen modelleri kameralara deploy ettim.
 
 <p align="center">
-  <img src="images/dataguess/poc_plastik_parca.jpg" width="260">
-  <img src="images/dataguess/saha_etiket.jpg" width="260">
-  <img src="images/dataguess/poc_elektronik_kart.jpg" width="260">
+  <img src="images/calismalar/poc_plastik_parca.jpg" width="260">
+  <img src="images/calismalar/saha_etiket.jpg" width="260">
+  <img src="images/calismalar/poc_elektronik_kart.jpg" width="260">
 </p>
 
 ---
