@@ -10,12 +10,59 @@ I'm a final-year computer engineering student working in AI, mainly on computer 
 
 ## Industrial AI
 
-Computer vision work for production lines in my long-term AI engineering internship at Dataguess. As these are company and customer projects, I don't share details, images or code.
+Computer vision work for production lines from my long-term AI engineering internship at Dataguess.
 
-* **Defect detection:** Data labeling and model training for YOLO-based object detection models that find defects on parts on a production line.
-* **Non-contact measurement (POC):** A feasibility study for a system that reads drawing dimensions of different part types with a camera and checks them against tolerances: calibration, edge and geometry fitting, a measurement panel and reporting.
-* **Field work:** Image collection, labeling and running the model on the camera on the line in POCs such as defect detection and presence/absence checks.
-* **Technologies:** Python · YOLO · OpenCV · NumPy · DepthAI (Luxonis OAK)
+### Defect Detection on a Press Line
+An object detection model that finds defects on metal parts coming off a hot press line.
+
+* **My role:** Support with data labeling and model training
+* **Model:** YOLOv11 Nano · 1024×1024
+* **Results:** Precision 0.97 · Recall 0.97 · mAP50 0.98 · mAP50-95 0.72
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e59276ca-6cb8-4f8b-8f24-1d1975b9bc90" width="400">
+  <img src="https://github.com/user-attachments/assets/49f4b088-e795-4668-a6cb-fa3cb7f001f1" width="400">
+</p>
+<p align="center"><sub>Blurred for confidentiality</sub></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d0a49b0-b3e0-4197-b206-f6783d020ca4" width="800">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/acbb0c43-b896-4568-964a-eee540153cae" width="400">
+</p>
+
+### Multi-Part Non-Contact Measurement (POC)
+A feasibility study for a system that reads drawing dimensions of six part types (flat glass panel, sheet metal part, bent tube, turned part, screw and cable harness) with a camera, without touching the part, checks them against tolerances and gives an OK/NOK result. I set up the lighting, calibration and measurement method for each part separately, and built a live measurement panel, the measurement videos shown to the customer and automatic report generation.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0d5e71d-9ff1-4a19-a53c-4031e3fb717c" width="800">
+</p>
+<p align="center"><sub>Examples, blurred for confidentiality</sub></p>
+
+**Method:** Distortion and perspective correction · Calibration from the part itself or from a standard-size card · Sub-pixel edges, RANSAC and circle fitting · Backlit silhouette profiles · Color and stripe recognition in Lab space · Cable length from the centerline · Consistency checks that report "could not measure" instead of a wrong number
+
+**Results:** Screws 6/6 and cable colors 9/9 correct; 12 of 13 dimensions on the panel and 6 of 10 on the turned part within tolerance. Repeatability of ±0.02 mm on the panel and 0.03 mm across repeated shots of the turned part. The causes of the out-of-tolerance dimensions (part placement, oblique viewing angle, orientation) were identified, and a fixed fixture and calibration in both orientations were recommended.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a02937d4-233f-4725-826b-00eaf381f12e" width="700">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1c7b6cf1-6629-4b3e-8e5e-c757c39c7b2a" width="520">
+  <img src="https://github.com/user-attachments/assets/3b7cfc0a-3997-4d23-a9a5-a097504e6218" width="340">
+</p>
+<p align="center"><sub>Representative images: outputs of the sample code on synthetic test scenes</sub></p>
+
+**Technologies:** Python · OpenCV · NumPy · Pillow · DepthAI · ffmpeg
+
+### Other Field Work
+POC and field projects on different production lines, such as defect detection and presence/absence checks. I worked on different steps of the process, from collecting and labeling images to running the model on the camera on the line.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a5d0b827-291a-48be-b91a-60d23cac9a7c" width="260">
+  <img src="https://github.com/user-attachments/assets/80fb73f6-128c-40fb-95bc-38439c72aa00" width="260">
+  <img src="https://github.com/user-attachments/assets/ade6e7fc-26cf-41ce-b1be-c480e67ddb24" width="260">
+</p>
+<p align="center"><sub>Examples from POC and field work, blurred for confidentiality</sub></p>
 
 ---
 

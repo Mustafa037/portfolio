@@ -10,12 +10,59 @@ Bilgisayar mühendisliği son sınıf öğrencisiyim. Yapay zeka alanında, ağ�
 
 ## Endüstriyel Yapay Zeka
 
-Dataguess'teki uzun dönem yapay zeka mühendisliği stajımda üretim hatları için bilgisayarlı görü çalışmaları yapıyorum. Şirket ve müşteri projeleri olduğu için ayrıntı, görsel ve kod paylaşmıyorum.
+Dataguess'teki uzun dönem yapay zeka mühendisliği stajımda üretim hatları için yaptığım bilgisayarlı görü çalışmaları.
 
-* **Hata tespiti:** Üretim hattındaki parçalarda hata tespiti için YOLO tabanlı nesne tespiti modellerinde veri etiketleme ve model eğitimi.
-* **Temassız ölçüm (POC):** Farklı parça tiplerinde teknik resim ölçülerini kamerayla okuyup toleransla karşılaştıran bir ölçüm sistemi üzerine fizibilite çalışması: kalibrasyon, kenar ve geometri uydurma, ölçüm paneli ve raporlama.
-* **Saha çalışmaları:** Hata tespiti ve varlık/yokluk kontrolü gibi POC'larda görüntü toplama, etiketleme ve modelin hattaki kamerada çalıştırılması.
-* **Teknolojiler:** Python · YOLO · OpenCV · NumPy · DepthAI (Luxonis OAK)
+### Pres Hattında Hata Tespiti
+Sıcak pres hattından çıkan metal parçalardaki hataları tespit eden nesne tespiti modeli.
+
+* **Görevim:** Veri etiketleme ve model eğitimine destek
+* **Model:** YOLOv11 Nano · 1024×1024
+* **Sonuç:** Precision 0.97 · Recall 0.97 · mAP50 0.98 · mAP50-95 0.72
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e59276ca-6cb8-4f8b-8f24-1d1975b9bc90" width="400">
+  <img src="https://github.com/user-attachments/assets/49f4b088-e795-4668-a6cb-fa3cb7f001f1" width="400">
+</p>
+<p align="center"><sub>Gizlilik nedeniyle bulanıklaştırıldı</sub></p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d0a49b0-b3e0-4197-b206-f6783d020ca4" width="800">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/acbb0c43-b896-4568-964a-eee540153cae" width="400">
+</p>
+
+### Çok Parçalı Temassız Ölçüm (POC)
+Altı farklı parça tipinde (düz cam panel, sac parça, bükülmüş boru, döner parça, vida ve kablo demeti) teknik resim ölçülerini kamerayla, parçaya dokunmadan okuyup toleransla karşılaştıran ve OK/NOK sonucu veren bir ölçüm sistemi üzerine fizibilite çalışması. Her parça için ışık, kalibrasyon ve ölçüm yöntemini ayrı kurdum; canlı ölçüm paneli, müşteriye gösterilen ölçüm videoları ve otomatik rapor üretimini geliştirdim.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0d5e71d-9ff1-4a19-a53c-4031e3fb717c" width="800">
+</p>
+<p align="center"><sub>Örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
+
+**Yöntem:** Distorsiyon ve perspektif düzeltmesi · Parçanın kendisiyle ya da standart ölçülü bir kartla kalibrasyon · Alt-piksel kenar, RANSAC ve daire uydurma · Alttan aydınlatmalı siluet profili · Lab uzayında renk ve şerit tanıma · Kablo orta çizgisinden boy · Yanlış sonuç yerine "ölçülemedi" diyen tutarlılık denetimleri
+
+**Sonuç:** Vida 6/6 ve kablo renkleri 9/9 doğru; panelde 13 ölçüden 12'si, döner parçada 10 ölçüden 6'sı tolerans içinde. Panelde ±0,02 mm, döner parçada tekrar çekimlerde 0,03 mm tekrarlanabilirlik. Tolerans dışı kalan ölçülerin nedenleri (parçanın yerleşimi, eğik bakış, yön etkisi) ayrıştırıldı; çözüm olarak sabit fikstür ve iki yönlü kalibrasyon önerildi.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a02937d4-233f-4725-826b-00eaf381f12e" width="700">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1c7b6cf1-6629-4b3e-8e5e-c757c39c7b2a" width="520">
+  <img src="https://github.com/user-attachments/assets/3b7cfc0a-3997-4d23-a9a5-a097504e6218" width="340">
+</p>
+<p align="center"><sub>Temsili görseller: örnek kodun sentetik test sahnelerindeki çıktıları</sub></p>
+
+**Teknolojiler:** Python · OpenCV · NumPy · Pillow · DepthAI · ffmpeg
+
+### Diğer Saha Çalışmaları
+Farklı üretim hatlarında hata tespiti ve varlık/yokluk kontrolü gibi POC ve saha çalışmaları. Bu işlerde görüntü toplama ve etiketlemeden modelin hattaki kamerada çalıştırılmasına kadar sürecin farklı adımlarında yer aldım.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a5d0b827-291a-48be-b91a-60d23cac9a7c" width="260">
+  <img src="https://github.com/user-attachments/assets/80fb73f6-128c-40fb-95bc-38439c72aa00" width="260">
+  <img src="https://github.com/user-attachments/assets/ade6e7fc-26cf-41ce-b1be-c480e67ddb24" width="260">
+</p>
+<p align="center"><sub>POC ve saha çalışmalarından örnekler, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
 
 ---
 
