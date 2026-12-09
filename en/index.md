@@ -1,8 +1,10 @@
 # Mustafa Sarı | Computer Engineering & AI
 
-I'm a final-year computer engineering student working in AI, mainly on computer vision, image processing and deep learning.
+I'm a final-year computer engineering student. I build systems that turn images into reliable, validated data: camera-based measurement and defect detection on production lines, and VLM line-item extraction from receipts.
 
-**Tools:** Python · PyTorch · YOLO · OpenCV · LLM APIs (Gemini) · FastAPI · Docker
+**Highlights:** ±0.02 mm non-contact measurement on glass panels · 0.98 mAP50 press-line defect detection · 96.0% total F1 extracting receipt line items with a VLM
+
+**Tools:** Python · PyTorch · YOLO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
 
 [mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 
@@ -91,12 +93,6 @@ A two-stage system based on YOLOv8: the plate region is detected and cropped fir
 
 ### 3. Skin Cancer Classification from Dermoscopic Images
 A four-person team project for the Artificial Neural Networks course. On the ISIC 2018 dataset, we compared YOLOv8-Cls, EfficientNet (B0–B3), MobileNetV2 and ResNet50 under the same training conditions.
-* **Results:** Best overall accuracy of 81.15% with YOLOv8-Cls; best melanoma recall of 74.26% with EfficientNet-B0.
+* **Results:** Best overall accuracy of 81.15% with YOLOv8-Cls; best melanoma recall of 74.27% with EfficientNet-B0.
 * **Technologies:** PyTorch, YOLOv8, Scikit-Learn
 * [Source Code and Report](https://github.com/Mustafa037/skin-cancer-classification-deep-learning)
-
-
-## Other Work
-
-* **Diabetes Risk Prediction:** A Streamlit app that predicts diabetes risk with Random Forest on the Pima dataset, with missing-value handling and feature engineering (glucose/insulin ratio, BMI and age groups). [Source Code](https://github.com/Mustafa037/Diabetes-risk-prediction-app-ML) · [Live Demo](https://diabetes-risk-prediction-app-ml-tkfrjp7u4vewzjcj9cjkfz.streamlit.app/)
-* **Machine Learning Cookbook:** A collection of notebooks on exploratory data analysis, regression, SVM, Naive Bayes and hyperparameter optimization. [Notebooks](https://github.com/Mustafa037/machine-learning-exercises)

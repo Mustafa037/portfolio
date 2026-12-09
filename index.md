@@ -1,8 +1,10 @@
 # Mustafa Sarı | Bilgisayar Mühendisliği ve Yapay Zeka
 
-Bilgisayar mühendisliği son sınıf öğrencisiyim. Yapay zeka alanında, ağırlıklı olarak bilgisayarlı görü, görüntü işleme ve derin öğrenme üzerine çalışıyorum.
+Bilgisayar mühendisliği son sınıf öğrencisiyim. Görüntüden güvenilir, doğrulanmış veri çıkaran sistemler kuruyorum: üretim hattında kamerayla ölçüm ve hata tespiti, fişte VLM ile kalem çıkarımı.
 
-**Araçlar:** Python · PyTorch · YOLO · OpenCV · LLM API'leri (Gemini) · FastAPI · Docker
+**Öne çıkanlar:** Cam panelde ±0,02 mm temassız ölçüm · Pres hattı hata tespitinde mAP50 0,98 · Fişten VLM ile kalem çıkarımında Toplam F1 %96,0
+
+**Araçlar:** Python · PyTorch · YOLO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
 
 [mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 
@@ -91,12 +93,6 @@ YOLOv8 tabanlı iki aşamalı sistem: önce plaka bölgesi tespit edilip kırpı
 
 ### 3. Dermatoskopik Görüntülerle Deri Kanseri Sınıflandırması
 Yapay Sinir Ağları dersi kapsamında 4 kişilik ekiple yaptığımız proje. ISIC 2018 veri setinde YOLOv8-Cls, EfficientNet (B0–B3), MobileNetV2 ve ResNet50 mimarilerini aynı eğitim koşullarında karşılaştırdık.
-* **Sonuç:** En yüksek genel doğruluk YOLOv8-Cls ile %81.15, melanomda en yüksek recall EfficientNet-B0 ile %74.26.
+* **Sonuç:** En yüksek genel doğruluk YOLOv8-Cls ile %81.15, melanomda en yüksek recall EfficientNet-B0 ile %74.27.
 * **Teknolojiler:** PyTorch, YOLOv8, Scikit-Learn
 * [Kaynak Kodları ve Rapor](https://github.com/Mustafa037/skin-cancer-classification-deep-learning)
-
-
-## Diğer Çalışmalar
-
-* **Diyabet Risk Tahmini:** Pima veri setinde eksik veri iyileştirmesi ve öznitelik mühendisliği (Glukoz/İnsülin oranı, BMI/yaş grupları) ile Random Forest tabanlı risk tahmini yapan Streamlit uygulaması. [Kaynak Kodları](https://github.com/Mustafa037/Diabetes-risk-prediction-app-ML) · [Canlı Demo](https://diabetes-risk-prediction-app-ml-tkfrjp7u4vewzjcj9cjkfz.streamlit.app/)
-* **Machine Learning Cookbook:** Keşifsel veri analizi, regresyon, SVM, Naive Bayes ve hiperparametre optimizasyonu çalışmalarımı içeren notebook havuzu. [Notebook Havuzu](https://github.com/Mustafa037/machine-learning-exercises)
