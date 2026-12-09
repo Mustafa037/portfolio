@@ -2,7 +2,7 @@
 
 Bilgisayar mühendisliği son sınıf öğrencisiyim. Yapay zeka alanında, ağırlıklı olarak bilgisayarlı görü, görüntü işleme ve derin öğrenme üzerine çalışıyorum.
 
-**Araçlar:** Python · PyTorch · YOLO · OpenCV · FastAPI · Docker
+**Araçlar:** Python · PyTorch · YOLO · OpenCV · LLM API'leri (Gemini) · FastAPI · Docker
 
 [mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 

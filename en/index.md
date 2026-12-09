@@ -2,7 +2,7 @@
 
 I'm a final-year computer engineering student working in AI, mainly on computer vision, image processing and deep learning.
 
-**Tools:** Python · PyTorch · YOLO · OpenCV · FastAPI · Docker
+**Tools:** Python · PyTorch · YOLO · OpenCV · LLM APIs (Gemini) · FastAPI · Docker
 
 [mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 
