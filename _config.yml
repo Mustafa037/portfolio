@@ -1,0 +1,19 @@
+title: Mustafa Sarı
+description: Bilgisayarlı görü ve yapay zeka çalışmaları
+lang: tr
+theme: jekyll-theme-primer
+
+# Sayfa ayarları burada; .md dosyaları front matter'sız kalsın ki GitHub'da temiz görünsün.
+defaults:
+  - scope:
+      path: "index.md"
+    values:
+      title: Portfolyo
+      alt_url: /en/
+  - scope:
+      path: "en"
+    values:
+      title: Portfolio
+      lang: en
+      alt_url: /
+      description: Computer vision and AI work by Mustafa Sarı

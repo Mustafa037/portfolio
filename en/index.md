@@ -1,0 +1,55 @@
+# Mustafa Sarı | Computer Engineering & AI
+
+I'm a final-year computer engineering student working in AI, mainly on computer vision, image processing and deep learning.
+
+**Tools:** Python · PyTorch · YOLO · OpenCV · FastAPI · Docker
+
+[mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
+
+---
+
+## Industrial AI
+
+Computer vision work for production lines in my long-term AI engineering internship at Dataguess. As these are company and customer projects, I don't share details, images or code.
+
+* **Defect detection:** Data labeling and model training for YOLO-based object detection models that find defects on parts on a production line.
+* **Non-contact measurement (POC):** A feasibility study for a system that reads drawing dimensions of different part types with a camera and checks them against tolerances: calibration, edge and geometry fitting, a measurement panel and reporting.
+* **Field work:** Image collection, labeling and running the model on the camera on the line in POCs such as defect detection and presence/absence checks.
+* **Technologies:** Python · YOLO · OpenCV · NumPy · DepthAI (Luxonis OAK)
+
+---
+
+## Personal Projects
+
+### 1. Mutabık: Receipt OCR and Reconciliation System
+An application that reads a receipt photo with local OCR and verifies the result with Subtotal + VAT = Total and payment cross-checks; receipts that don't add up are flagged as "suspicious" together with the reason. An optional LLM layer (Gemini, Gemma 4) also extracts line items and checks them with the same rules.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mustafa037/mutabik/main/docs/screenshots/mobil-akis.png" width="640">
+</p>
+
+* **Features:** OpenCV preprocessing, PaddleOCR reading, spending dashboard, mobile PWA and an LLM line-item extraction page.
+* **Engineering:** FastAPI, disk-cached and rate-limited LLM client, Docker Compose, 367 tests and GitHub Actions CI.
+* **Results:** On the 100-receipt CORD v2 test split (Indonesian receipts), image-to-LLM extraction got 91 of the 93 judgeable receipts right (Totals F1 96.0%, Item F1 94.4%). With OCR text only, the rules caught 40 of the 48 wrong answers of Gemma 4. On a synthetic OCR test, field accuracy was 96–100%.
+* **Technologies:** Python, FastAPI, PaddleOCR, OpenCV, Gemini API, Gemma 4, SQLite, Streamlit, Docker
+* [Source Code](https://github.com/Mustafa037/mutabik) · [Detailed benchmark (Turkish)](https://github.com/Mustafa037/mutabik/blob/main/docs/CORD_KIYASI.md)
+
+
+### 2. Automatic License Plate Recognition
+A two-stage system based on YOLOv8: the plate region is detected and cropped first, then a second model detects the characters and orders them left to right to build the plate text.
+* **Features:** Plate detection and cropping, reading by character-level object detection instead of classic OCR, multiple plates per image, results visualized with detection boxes.
+* **Technologies:** Python, YOLOv8, OpenCV, Streamlit, NumPy, Pillow
+* [Source Code](https://github.com/Mustafa037/number-plate-recognition-app) · [Live Demo](https://number-plate-recognition-app-6sv7vxpkfkpk6w3pkt692l.streamlit.app/)
+
+
+### 3. Skin Cancer Classification from Dermoscopic Images
+A four-person team project for the Artificial Neural Networks course. On the ISIC 2018 dataset, we compared YOLOv8-Cls, EfficientNet (B0–B3), MobileNetV2 and ResNet50 under the same training conditions.
+* **Results:** Best overall accuracy of 81.15% with YOLOv8-Cls; best melanoma recall of 74.26% with EfficientNet-B0.
+* **Technologies:** PyTorch, YOLOv8, Scikit-Learn
+* [Source Code and Report](https://github.com/Mustafa037/skin-cancer-classification-deep-learning)
+
+
+## Other Work
+
+* **Diabetes Risk Prediction:** A Streamlit app that predicts diabetes risk with Random Forest on the Pima dataset, with missing-value handling and feature engineering (glucose/insulin ratio, BMI and age groups). [Source Code](https://github.com/Mustafa037/Diabetes-risk-prediction-app-ML) · [Live Demo](https://diabetes-risk-prediction-app-ml-tkfrjp7u4vewzjcj9cjkfz.streamlit.app/)
+* **Machine Learning Cookbook:** A collection of notebooks on exploratory data analysis, regression, SVM, Naive Bayes and hyperparameter optimization. [Notebooks](https://github.com/Mustafa037/machine-learning-exercises)
