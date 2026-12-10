@@ -85,9 +85,10 @@ An application that reads a receipt photo with local OCR and verifies the result
 
 
 ### 2. Automatic License Plate Recognition
-A two-stage system based on YOLOv8: the plate region is detected and cropped first, then a second model detects the characters and orders them left to right to build the plate text.
-* **Features:** Plate detection and cropping, reading by character-level object detection instead of classic OCR, multiple plates per image, results visualized with detection boxes.
-* **Technologies:** Python, YOLOv8, OpenCV, Streamlit, NumPy, Pillow
+A two-stage system based on YOLOv8n: the plate region is detected and cropped first, then a second model detects the characters and splits them into rows (two-row plates included) to build the plate text.
+* **Results:** On 534 held-out images from an independent dataset, plate detection reaches 0.76 mAP50 (0.78 on its own validation set). The weak spot is small plates: recall is 0.89 for plates wider than 120 px and 0.20 for plates narrower than 80 px.
+* **Optimization:** The first ONNX export was 1.8× slower than PyTorch because its fixed 640×640 input padded every frame to a square. With dynamic input shapes, CPU latency dropped from 99 ms to 82 ms with identical output on all 534 images.
+* **Technologies:** Python, YOLOv8, ONNX Runtime, OpenCV, FastAPI, Docker, Streamlit
 * [Source Code](https://github.com/Mustafa037/number-plate-recognition-app) · [Live Demo](https://number-plate-recognition-app-6sv7vxpkfkpk6w3pkt692l.streamlit.app/)
 
 

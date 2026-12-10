@@ -85,9 +85,10 @@ Fiş fotoğrafını yerel OCR ile okuyup sonucu Matrah + KDV = Toplam ve ödeme 
 
 
 ### 2. Otomatik Araç Plaka Tanıma Sistemi
-YOLOv8 tabanlı iki aşamalı sistem: önce plaka bölgesi tespit edilip kırpılıyor, ardından ayrı bir model karakterleri tespit edip soldan sağa dizerek plaka metnini oluşturuyor.
-* **Özellikler:** Plaka tespiti ve kırpma, klasik OCR yerine karakter bazlı nesne tespiti ile okuma, tek görselde birden fazla plaka desteği, tespit kutularıyla görselleştirilmiş sonuçlar.
-* **Teknolojiler:** Python, YOLOv8, OpenCV, Streamlit, NumPy, Pillow
+YOLOv8n tabanlı iki aşamalı sistem: önce plaka bölgesi tespit edilip kırpılıyor, ardından ayrı bir model karakterleri tespit edip satırlara ayırarak (iki satırlı plakalar dahil) plaka metnini oluşturuyor.
+* **Sonuç:** Modelin hiç görmediği 534 görsellik bağımsız bir veri setinde plaka tespiti mAP50 0,76 (kendi doğrulama setinde 0,78). Zayıf nokta küçük plakalar: recall 120 px'ten geniş plakalarda 0,89, 80 px'ten dar olanlarda 0,20.
+* **Optimizasyon:** İlk ONNX dışa aktarımı PyTorch'tan 1,8 kat yavaştı; neden sabit 640×640 girdinin her kareyi kareye doldurmasıydı. Dinamik girdi boyutuyla CPU gecikmesi 99 ms'den 82 ms'ye indi, 534 görselin hepsinde çıktı birebir aynı kaldı.
+* **Teknolojiler:** Python, YOLOv8, ONNX Runtime, OpenCV, FastAPI, Docker, Streamlit
 * [Kaynak Kodları](https://github.com/Mustafa037/number-plate-recognition-app) · [Canlı Demo](https://number-plate-recognition-app-6sv7vxpkfkpk6w3pkt692l.streamlit.app/)
 
 
