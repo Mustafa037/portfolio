@@ -1,6 +1,6 @@
 # Mustafa Sarı | Computer Engineering & AI
 
-I'm a final-year computer engineering student. I build systems that turn images into reliable, validated data: camera-based measurement and defect detection on production lines, and VLM line-item extraction from receipts.
+I'm a final-year computer engineering student and an AI engineering intern at Dataguess. I work on camera-based measurement and defect detection projects for production lines, and in my own projects I build applications that combine computer vision with large language models.
 
 **Highlights:** ±0.02 mm non-contact measurement on glass panels · 0.98 mAP50 press-line defect detection · 96.0% total F1 extracting receipt line items with a VLM
 

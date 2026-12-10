@@ -1,6 +1,6 @@
 # Mustafa Sarı | Bilgisayar Mühendisliği ve Yapay Zeka
 
-Bilgisayar mühendisliği son sınıf öğrencisiyim. Görüntüden güvenilir, doğrulanmış veri çıkaran sistemler kuruyorum: üretim hattında kamerayla ölçüm ve hata tespiti, fişte VLM ile kalem çıkarımı.
+Bilgisayar mühendisliği son sınıf öğrencisiyim ve Dataguess'te yapay zeka mühendisliği stajyeri olarak çalışıyorum. Üretim hatlarında kamera tabanlı ölçüm ve hata tespiti projelerinde yer alıyor, kişisel projelerimde görüntü işlemeyi büyük dil modelleriyle birleştiren uygulamalar geliştiriyorum.
 
 **Öne çıkanlar:** Cam panelde ±0,02 mm temassız ölçüm · Pres hattı hata tespitinde mAP50 0,98 · Fişten VLM ile kalem çıkarımında Toplam F1 %96,0
 
