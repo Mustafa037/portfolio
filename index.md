@@ -2,7 +2,7 @@
 
 Bilgisayar mühendisliği son sınıf öğrencisiyim ve Dataguess'te yapay zeka mühendisliği stajyeri olarak çalışıyorum. Üretim hatlarında kamera tabanlı ölçüm ve hata tespiti projelerinde yer alıyor, kişisel projelerimde görüntü işlemeyi büyük dil modelleriyle birleştiren uygulamalar geliştiriyorum.
 
-**Öne çıkanlar:** Cam panelde ±0,02 mm temassız ölçüm · Pres hattı hata tespitinde mAP50 0,98 · Fişten VLM ile kalem çıkarımında Toplam F1 %96,0
+**Öne çıkanlar:** Cam panelde ±0,02 mm temassız ölçüm · Pres hattı hata tespitinde mAP50 0,98 · VLM ile fiş okumada Toplam F1 %96,0
 
 **Araçlar:** Python · PyTorch · YOLO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
 
