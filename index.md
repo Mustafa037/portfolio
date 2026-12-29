@@ -4,7 +4,7 @@ Bilgisayar mühendisliği son sınıf öğrencisiyim ve Dataguess'te yapay zeka 
 
 **Öne çıkanlar:** Cam panelde ±0,02 mm temassız ölçüm · Pres hattı hata tespitinde mAP50 0,98 · VLM ile fiş okumada Toplam F1 %96,0
 
-**Araçlar:** Python · PyTorch · YOLO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
+**Araçlar:** Python · PyTorch · YOLO · OpenVINO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
 
 [mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 
@@ -32,6 +32,19 @@ Sıcak pres hattından çıkan metal parçalardaki hataları tespit eden nesne t
 <p align="center">
   <img src="https://github.com/user-attachments/assets/acbb0c43-b896-4568-964a-eee540153cae" width="400">
 </p>
+
+### Siyah Kenarlıkta Hata Tespiti (POC)
+Kamera altından elle geçirilen siyah kenarlıktaki küçük yüzey hatalarını canlı görüntüde tespit eden demo.
+
+* **Görevim:** Uçtan uca: görüntü toplama, etiketleme, model eğitimi ve canlı kamera testleri
+* **Veri:** 500'den fazla görüntü · Üç hata sınıfı: nokta, çizik, yüzey bozukluğu
+* **Model:** YOLOv11 Nano · 1024×1024
+* **Sonuç:** Precision 0.89 · Recall 0.87 · mAP50 0.91 · mAP50-95 0.44
+* **Hız:** Dizüstü bilgisayar CPU'sunda OpenVINO ile 13–17 FPS
+* **Süreç:** İlk modelin zayıf kaldığı hatalar için ek görüntü toplayıp modeli yeniden eğittim; güven eşiğini canlı denemelerdeki yanlış alarmlara göre ayarladım.
+* **Sınırlar:** En zayıf sınıf çizik. Doğrulama görüntüleri eğitimle aynı parçalardan geliyor, model görmediği parçalarda henüz denenmedi.
+
+**Teknolojiler:** Python · YOLO · OpenVINO · OpenCV · DepthAI
 
 ### Çok Parçalı Temassız Ölçüm (POC)
 Altı farklı parça tipinde (düz cam panel, sac parça, bükülmüş boru, döner parça, vida ve kablo demeti) teknik resim ölçülerini kamerayla, parçaya dokunmadan okuyup toleransla karşılaştıran ve OK/NOK sonucu veren bir ölçüm sistemi üzerine fizibilite çalışması. Her parça için ışık, kalibrasyon ve ölçüm yöntemini ayrı kurdum; canlı ölçüm paneli, müşteriye gösterilen ölçüm videoları ve otomatik rapor üretimini geliştirdim.

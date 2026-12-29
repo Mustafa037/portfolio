@@ -4,7 +4,7 @@ I'm a final-year computer engineering student and an AI engineering intern at Da
 
 **Highlights:** ±0.02 mm non-contact measurement on glass panels · 0.98 mAP50 press-line defect detection · 96.0% total F1 extracting receipt line items with a VLM
 
-**Tools:** Python · PyTorch · YOLO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
+**Tools:** Python · PyTorch · YOLO · OpenVINO · OpenCV · VLM / LLM (Gemini, Gemma) · FastAPI · Docker
 
 [mustaf4sari@gmail.com](mailto:mustaf4sari@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mustafa-sar%C4%B1-2a0805286) · [GitHub](https://github.com/Mustafa037)
 
@@ -32,6 +32,19 @@ An object detection model that finds defects on metal parts coming off a hot pre
 <p align="center">
   <img src="https://github.com/user-attachments/assets/acbb0c43-b896-4568-964a-eee540153cae" width="400">
 </p>
+
+### Defect Detection on Black Edge Trim (POC)
+A demo that detects small surface defects in live video while black edge trim is moved under the camera by hand.
+
+* **My role:** End to end: image collection, labeling, model training and live camera tests
+* **Data:** More than 500 images · Three defect classes: spot, scratch, surface damage
+* **Model:** YOLOv11 Nano · 1024×1024
+* **Results:** Precision 0.89 · Recall 0.87 · mAP50 0.91 · mAP50-95 0.44
+* **Speed:** 13–17 FPS on a laptop CPU with OpenVINO
+* **Process:** I collected more images of the defects the first model was weak on and retrained it; I set the confidence threshold based on false alarms in live trials.
+* **Limitations:** Scratches are the weakest class. The validation images come from the same parts as the training images, and the model has not been tested on unseen parts yet.
+
+**Technologies:** Python · YOLO · OpenVINO · OpenCV · DepthAI
 
 ### Multi-Part Non-Contact Measurement (POC)
 A feasibility study for a system that reads drawing dimensions of six part types (flat glass panel, sheet metal part, bent tube, turned part, screw and cable harness) with a camera, without touching the part, checks them against tolerances and gives an OK/NOK result. I set up the lighting, calibration and measurement method for each part separately, and built a live measurement panel, the measurement videos shown to the customer and automatic report generation.
