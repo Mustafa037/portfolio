@@ -44,6 +44,11 @@ A demo that detects small surface defects in live video while black edge trim is
 * **Process:** I collected more images of the defects the first model was weak on and retrained it; I set the confidence threshold based on false alarms in live trials.
 * **Limitations:** Scratches are the weakest class. The validation images come from the same parts as the training images, and the model has not been tested on unseen parts yet.
 
+<p align="center">
+  <img src="../assets/kenarlik-hata-en.png" alt="Examples of a spot, a scratch and surface damage found by the model" width="800">
+</p>
+<p align="center"><sub>Model detections, blurred for confidentiality</sub></p>
+
 **Technologies:** Python · YOLO · OpenVINO · OpenCV · DepthAI
 
 ### Multi-Part Non-Contact Measurement (POC)

@@ -44,6 +44,11 @@ Kamera altından elle geçirilen siyah kenarlıktaki küçük yüzey hataların�
 * **Süreç:** İlk modelin zayıf kaldığı hatalar için ek görüntü toplayıp modeli yeniden eğittim; güven eşiğini canlı denemelerdeki yanlış alarmlara göre ayarladım.
 * **Sınırlar:** En zayıf sınıf çizik. Doğrulama görüntüleri eğitimle aynı parçalardan geliyor, model görmediği parçalarda henüz denenmedi.
 
+<p align="center">
+  <img src="assets/kenarlik-hata-tr.png" alt="Modelin bulduğu nokta, çizik ve yüzey bozukluğu örnekleri" width="800">
+</p>
+<p align="center"><sub>Model tespitleri, gizlilik nedeniyle bulanıklaştırıldı</sub></p>
+
 **Teknolojiler:** Python · YOLO · OpenVINO · OpenCV · DepthAI
 
 ### Çok Parçalı Temassız Ölçüm (POC)
